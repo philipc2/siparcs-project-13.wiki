@@ -1,10 +1,12 @@
 ## Week 1
+Onboarding
 
 ## Week 2
 
 ## Week 3
 
 ## Week 4
+Project Pythia Cook-Off
 
 ## Week 5
 
@@ -19,3 +21,4 @@
 ## Week 10
 
 ## Week 11
+Final Presentations
