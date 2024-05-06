@@ -1,1 +1,0 @@
-![image](https://github.com/philipc2/siparcs-project-13/assets/67855069/974d26f5-2048-48fb-a5a4-cc4ca16524ef)
